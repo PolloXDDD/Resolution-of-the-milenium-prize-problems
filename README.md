@@ -27,6 +27,3 @@ An archive of established solutions and proposed resolutions of the seven Millen
 - [Clay Mathematics Institute — Millennium Prize Problems](https://www.claymath.org/millennium-problems/)
 - [OpenAI mathematics repository](https://github.com/openai/math)
 
-## Verification note
-
-Recent claims are listed provisionally, based on reported manuscripts; their correctness, scope and current independent verification have not been independently established for this tracker. The BSD rank equality claim is distinct from the refined leading-coefficient formula. Inclusion in this archive does not imply official recognition by the Clay Mathematics Institute.
